@@ -1,0 +1,14 @@
+import 'package:hive/hive.dart';
+
+part 'event.g.dart';
+
+@HiveType(typeId: 0)
+class Event extends HiveObject {
+  @HiveField(0)
+  String title;
+
+  @HiveField(1)
+  int updates;
+
+  Event({required this.title, required this.updates});
+}
